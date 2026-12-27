@@ -50,13 +50,13 @@ Copy `chip/settings_example.py` to `chip/settings.py` and fill in:
    ```
 
    If the chip is not found, hold its BOOT button, press RESET, let go of BOOT, and try again. Press RESET when it is done.
-4. Check the wiring first. From the `led-board/firmware` folder:
+4. Check the wiring first. From the `chip` folder here:
 
    ```
-   python -m mpremote cp board_test.py ../led_map.json :
+   python -m mpremote cp board_test.py led_map.json :
    python -m mpremote exec "import board_test; board_test.run()"
    ```
-5. Copy the program. From the `chip` folder here:
+5. Copy the program, from the same folder:
 
    ```
    python -m mpremote cp -r ledmap :
@@ -83,11 +83,12 @@ After changing `settings.py`, copy it again: `python -m mpremote cp settings.py 
 ## Keep it up to date
 
 - **Timetable:** the stored one is the week of 4 January 2027, repeated. Holidays are not in it. The program slows M3 down on purpose: Rejseplanen's file says 23 minutes for a full loop, the metro operator says about 28. Renew it every few months, as `tools/make_timetable.py` explains.
-- **LED numbers:** `chip/led_map.json` is a copy of `led-board/led_map.json`. If the board's design changes, copy the new file here and to the board.
+- **LED numbers:** `chip/led_map.json` comes with the design files of the board. If the design changes, copy the new file here and to the board.
 
 ## Files
 
 - `chip/main.py`: wifi, clock and LEDs, for the ESP32 only
+- `chip/board_test.py`: wiring test
 - `chip/ledmap/live.py`: live S-trains
 - `chip/ledmap/timetable.py`: trains from the stored timetable
 - `chip/ledmap/app.py`: chooses between them
