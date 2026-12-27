@@ -1,0 +1,4454 @@
+{
+ "board": {
+  "width_mm": 456,
+  "height_mm": 450,
+  "origin": "lower left, seen from the front"
+ },
+ "numbering": "led is the position on the single data wire, from 0. preview_number is the light's number in the on-screen preview (RegionLayout with the schematic drawing).",
+ "feeds": [
+  0,
+  50,
+  100,
+  150,
+  200,
+  250,
+  268
+ ],
+ "colours": {
+  "M1": "#0a8f4f",
+  "M2": "#f2b500",
+  "M3": "#d8232a",
+  "M4": "#1c8fd0",
+  "A": "#00a8e7",
+  "B": "#52ae32",
+  "Bx": "#adce6d",
+  "C": "#f39200",
+  "E": "#7c6eb0",
+  "F": "#fdc300",
+  "H": "#e74011"
+ },
+ "routes": {
+  "M1": [
+   227,
+   226,
+   225,
+   53,
+   54,
+   55,
+   56,
+   135,
+   136,
+   132,
+   131,
+   130,
+   127,
+   126,
+   120,
+   119,
+   118,
+   92,
+   93,
+   94,
+   103,
+   102,
+   95,
+   96,
+   97,
+   101,
+   100,
+   98,
+   99
+  ],
+  "M2": [
+   227,
+   226,
+   225,
+   53,
+   54,
+   55,
+   56,
+   135,
+   136,
+   132,
+   131,
+   130,
+   127,
+   126,
+   120,
+   119,
+   118,
+   117,
+   116,
+   104,
+   115,
+   114,
+   113,
+   105,
+   112,
+   111,
+   110,
+   106,
+   109,
+   107,
+   108
+  ],
+  "M3": [
+   124,
+   123,
+   122,
+   121,
+   120,
+   91,
+   90,
+   89,
+   88,
+   87,
+   85,
+   67,
+   66,
+   65,
+   133,
+   134,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   219,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   150,
+   151,
+   152,
+   124
+  ],
+  "M4": [
+   156,
+   155,
+   154,
+   153,
+   124,
+   123,
+   122,
+   121,
+   120,
+   91,
+   90,
+   89,
+   88,
+   87,
+   85,
+   84,
+   83,
+   82,
+   81,
+   80,
+   79,
+   78,
+   77,
+   76,
+   28
+  ],
+  "A": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   75,
+   74,
+   73,
+   72,
+   70,
+   69,
+   68,
+   85,
+   86,
+   129,
+   128,
+   127,
+   125,
+   124,
+   153,
+   154,
+   157,
+   158,
+   161,
+   168,
+   169,
+   170,
+   171,
+   172,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   183,
+   184,
+   185,
+   186,
+   187,
+   188,
+   189,
+   190,
+   191,
+   192
+  ],
+  "B": [
+   42,
+   41,
+   43,
+   44,
+   40,
+   39,
+   38,
+   45,
+   37,
+   46,
+   36,
+   35,
+   34,
+   33,
+   32,
+   61,
+   62,
+   63,
+   64,
+   71,
+   69,
+   68,
+   85,
+   86,
+   129,
+   128,
+   127,
+   125,
+   124,
+   153,
+   154,
+   157,
+   158,
+   159,
+   215,
+   214,
+   213,
+   212,
+   211,
+   210,
+   209,
+   208,
+   207,
+   206,
+   205,
+   204,
+   203,
+   202,
+   201,
+   200,
+   199,
+   198,
+   197,
+   196,
+   195,
+   194,
+   193
+  ],
+  "Bx": [
+   205,
+   206,
+   207,
+   208,
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   215,
+   159,
+   158,
+   157,
+   154,
+   153,
+   124,
+   125,
+   127,
+   128,
+   129,
+   86,
+   85,
+   68,
+   69,
+   71,
+   64,
+   63,
+   62,
+   61,
+   32,
+   33,
+   34,
+   35,
+   36,
+   46,
+   37,
+   45,
+   38,
+   39,
+   40,
+   44,
+   43,
+   41,
+   42
+  ],
+  "C": [
+   164,
+   163,
+   162,
+   165,
+   166,
+   167,
+   168,
+   161,
+   158,
+   157,
+   154,
+   153,
+   124,
+   125,
+   127,
+   128,
+   129,
+   86,
+   85,
+   68,
+   69,
+   71,
+   64,
+   63,
+   62,
+   60,
+   59,
+   58,
+   57,
+   52,
+   225,
+   226,
+   227,
+   228,
+   229,
+   230,
+   231,
+   232,
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242,
+   243,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   254,
+   255,
+   256,
+   257
+  ],
+  "E": [
+   182,
+   181,
+   180,
+   179,
+   178,
+   177,
+   176,
+   175,
+   174,
+   173,
+   172,
+   171,
+   170,
+   169,
+   168,
+   161,
+   158,
+   157,
+   154,
+   153,
+   124,
+   125,
+   127,
+   128,
+   129,
+   86,
+   85,
+   68,
+   69,
+   70,
+   72,
+   73,
+   74,
+   75,
+   28,
+   27,
+   26,
+   25,
+   24,
+   23,
+   22,
+   21,
+   20,
+   19,
+   18,
+   17,
+   16,
+   15,
+   14,
+   13,
+   12,
+   11,
+   10,
+   9,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2,
+   1,
+   0
+  ],
+  "F": [
+   28,
+   29,
+   30,
+   31,
+   32,
+   47,
+   48,
+   49,
+   50,
+   51,
+   225,
+   224,
+   223,
+   222,
+   221,
+   220,
+   219,
+   218,
+   217,
+   216,
+   215,
+   160,
+   168,
+   167,
+   166,
+   165,
+   162,
+   163,
+   164
+  ],
+  "H": [
+   257,
+   256,
+   255,
+   254,
+   253,
+   252,
+   251,
+   250,
+   249,
+   248,
+   247,
+   246,
+   245,
+   244,
+   243,
+   242,
+   241,
+   240,
+   239,
+   238,
+   237,
+   236,
+   235,
+   234,
+   233,
+   232,
+   231,
+   230,
+   229,
+   228,
+   227,
+   226,
+   225,
+   52,
+   57,
+   58,
+   59,
+   60,
+   62,
+   63,
+   64,
+   71,
+   69,
+   68,
+   85,
+   86,
+   129,
+   128,
+   127,
+   125,
+   124
+  ]
+ },
+ "key": {
+  "M1": 258,
+  "M2": 259,
+  "M3": 260,
+  "M4": 261,
+  "H": 262,
+  "F": 263,
+  "E": 264,
+  "C": 265,
+  "Bx": 266,
+  "B": 267,
+  "A": 268
+ },
+ "key_level": 0.7,
+ "leds": [
+  {
+   "led": 0,
+   "x": 14.0,
+   "y": 14.0,
+   "kind": "station",
+   "station": "Køge",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 44
+  },
+  {
+   "led": 1,
+   "x": 19.0,
+   "y": 19.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Køge",
+    "Ølby"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 169
+  },
+  {
+   "led": 2,
+   "x": 24.0,
+   "y": 24.0,
+   "kind": "station",
+   "station": "Ølby",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 45
+  },
+  {
+   "led": 3,
+   "x": 29.0,
+   "y": 29.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Køge Nord",
+    "Ølby"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 170
+  },
+  {
+   "led": 4,
+   "x": 34.0,
+   "y": 34.0,
+   "kind": "station",
+   "station": "Køge Nord",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 46
+  },
+  {
+   "led": 5,
+   "x": 39.0,
+   "y": 39.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Jersie",
+    "Køge Nord"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 171
+  },
+  {
+   "led": 6,
+   "x": 44.0,
+   "y": 44.0,
+   "kind": "station",
+   "station": "Jersie",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 47
+  },
+  {
+   "led": 7,
+   "x": 49.0,
+   "y": 49.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Jersie",
+    "Solrød Strand"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 172
+  },
+  {
+   "led": 8,
+   "x": 54.0,
+   "y": 54.0,
+   "kind": "station",
+   "station": "Solrød Strand",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 48
+  },
+  {
+   "led": 9,
+   "x": 59.0,
+   "y": 59.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Karlslunde",
+    "Solrød Strand"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 173
+  },
+  {
+   "led": 10,
+   "x": 64.0,
+   "y": 64.0,
+   "kind": "station",
+   "station": "Karlslunde",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 49
+  },
+  {
+   "led": 11,
+   "x": 69.0,
+   "y": 69.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Greve",
+    "Karlslunde"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 174
+  },
+  {
+   "led": 12,
+   "x": 74.0,
+   "y": 74.0,
+   "kind": "station",
+   "station": "Greve",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 50
+  },
+  {
+   "led": 13,
+   "x": 79.0,
+   "y": 79.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Greve",
+    "Hundige"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 175
+  },
+  {
+   "led": 14,
+   "x": 84.0,
+   "y": 84.0,
+   "kind": "station",
+   "station": "Hundige",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 51
+  },
+  {
+   "led": 15,
+   "x": 89.0,
+   "y": 89.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Hundige",
+    "Ishøj"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 176
+  },
+  {
+   "led": 16,
+   "x": 94.0,
+   "y": 94.0,
+   "kind": "station",
+   "station": "Ishøj",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 52
+  },
+  {
+   "led": 17,
+   "x": 101.12,
+   "y": 101.12,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Ishøj",
+    "Vallensbæk"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 177
+  },
+  {
+   "led": 18,
+   "x": 110.0,
+   "y": 104.0,
+   "kind": "station",
+   "station": "Vallensbæk",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 53
+  },
+  {
+   "led": 19,
+   "x": 119.0,
+   "y": 104.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Brøndby Strand",
+    "Vallensbæk"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 178
+  },
+  {
+   "led": 20,
+   "x": 128.0,
+   "y": 104.0,
+   "kind": "station",
+   "station": "Brøndby Strand",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 54
+  },
+  {
+   "led": 21,
+   "x": 137.0,
+   "y": 104.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Avedøre",
+    "Brøndby Strand"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 179
+  },
+  {
+   "led": 22,
+   "x": 146.0,
+   "y": 104.0,
+   "kind": "station",
+   "station": "Avedøre",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 55
+  },
+  {
+   "led": 23,
+   "x": 155.0,
+   "y": 104.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Avedøre",
+    "Friheden"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 180
+  },
+  {
+   "led": 24,
+   "x": 164.0,
+   "y": 104.0,
+   "kind": "station",
+   "station": "Friheden",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 56
+  },
+  {
+   "led": 25,
+   "x": 179.05,
+   "y": 105.05,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Friheden",
+    "Åmarken"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 181
+  },
+  {
+   "led": 26,
+   "x": 190.0,
+   "y": 116.0,
+   "kind": "station",
+   "station": "Åmarken",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 57
+  },
+  {
+   "led": 27,
+   "x": 197.0,
+   "y": 123.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "København Syd",
+    "Åmarken"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 182
+  },
+  {
+   "led": 28,
+   "x": 204.0,
+   "y": 130.0,
+   "kind": "station",
+   "station": "København Syd",
+   "between": null,
+   "lines": [
+    "M4",
+    "A",
+    "E",
+    "F"
+   ],
+   "preview_number": 33
+  },
+  {
+   "led": 29,
+   "x": 197.59,
+   "y": 136.41,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "København Syd",
+    "Vigerslev Allé"
+   ],
+   "lines": [
+    "F"
+   ],
+   "preview_number": 257
+  },
+  {
+   "led": 30,
+   "x": 194.0,
+   "y": 144.0,
+   "kind": "station",
+   "station": "Vigerslev Allé",
+   "between": null,
+   "lines": [
+    "F"
+   ],
+   "preview_number": 123
+  },
+  {
+   "led": 31,
+   "x": 194.0,
+   "y": 151.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Danshøj",
+    "Vigerslev Allé"
+   ],
+   "lines": [
+    "F"
+   ],
+   "preview_number": 256
+  },
+  {
+   "led": 32,
+   "x": 194.0,
+   "y": 158.0,
+   "kind": "station",
+   "station": "Danshøj",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx",
+    "F"
+   ],
+   "preview_number": 69
+  },
+  {
+   "led": 33,
+   "x": 185.5,
+   "y": 158.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Danshøj",
+    "Hvidovre"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 196
+  },
+  {
+   "led": 34,
+   "x": 177.0,
+   "y": 158.0,
+   "kind": "station",
+   "station": "Hvidovre",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 68
+  },
+  {
+   "led": 35,
+   "x": 168.5,
+   "y": 158.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Hvidovre",
+    "Rødovre"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 195
+  },
+  {
+   "led": 36,
+   "x": 160.0,
+   "y": 158.0,
+   "kind": "station",
+   "station": "Rødovre",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 67
+  },
+  {
+   "led": 37,
+   "x": 142.0,
+   "y": 158.0,
+   "kind": "station",
+   "station": "Brøndbyøster",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 66
+  },
+  {
+   "led": 38,
+   "x": 124.0,
+   "y": 158.0,
+   "kind": "station",
+   "station": "Glostrup",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 65
+  },
+  {
+   "led": 39,
+   "x": 115.0,
+   "y": 158.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Albertslund",
+    "Glostrup"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 192
+  },
+  {
+   "led": 40,
+   "x": 106.0,
+   "y": 158.0,
+   "kind": "station",
+   "station": "Albertslund",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 64
+  },
+  {
+   "led": 41,
+   "x": 79.0,
+   "y": 158.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Høje Taastrup",
+    "Taastrup"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 190
+  },
+  {
+   "led": 42,
+   "x": 70.0,
+   "y": 158.0,
+   "kind": "station",
+   "station": "Høje Taastrup",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 62
+  },
+  {
+   "led": 43,
+   "x": 88.0,
+   "y": 158.0,
+   "kind": "station",
+   "station": "Taastrup",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 63
+  },
+  {
+   "led": 44,
+   "x": 97.0,
+   "y": 158.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Albertslund",
+    "Taastrup"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 191
+  },
+  {
+   "led": 45,
+   "x": 133.0,
+   "y": 158.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Brøndbyøster",
+    "Glostrup"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 193
+  },
+  {
+   "led": 46,
+   "x": 151.0,
+   "y": 158.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Brøndbyøster",
+    "Rødovre"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 194
+  },
+  {
+   "led": 47,
+   "x": 184.61,
+   "y": 167.39,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Danshøj",
+    "Ålholm"
+   ],
+   "lines": [
+    "F"
+   ],
+   "preview_number": 255
+  },
+  {
+   "led": 48,
+   "x": 183.0,
+   "y": 180.0,
+   "kind": "station",
+   "station": "Ålholm",
+   "between": null,
+   "lines": [
+    "F"
+   ],
+   "preview_number": 122
+  },
+  {
+   "led": 49,
+   "x": 183.0,
+   "y": 188.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "KB Hallen",
+    "Ålholm"
+   ],
+   "lines": [
+    "F"
+   ],
+   "preview_number": 254
+  },
+  {
+   "led": 50,
+   "x": 183.0,
+   "y": 196.0,
+   "kind": "station",
+   "station": "KB Hallen",
+   "between": null,
+   "lines": [
+    "F"
+   ],
+   "preview_number": 121
+  },
+  {
+   "led": 51,
+   "x": 183.0,
+   "y": 205.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Flintholm",
+    "KB Hallen"
+   ],
+   "lines": [
+    "F"
+   ],
+   "preview_number": 253
+  },
+  {
+   "led": 52,
+   "x": 192.0,
+   "y": 205.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Flintholm",
+    "Peter Bangsvej"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 215
+  },
+  {
+   "led": 53,
+   "x": 192.5,
+   "y": 214.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Flintholm",
+    "Lindevang"
+   ],
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "preview_number": 135
+  },
+  {
+   "led": 54,
+   "x": 202.0,
+   "y": 214.0,
+   "kind": "station",
+   "station": "Lindevang",
+   "between": null,
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "preview_number": 2
+  },
+  {
+   "led": 55,
+   "x": 211.5,
+   "y": 214.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Fasanvej",
+    "Lindevang"
+   ],
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "preview_number": 149
+  },
+  {
+   "led": 56,
+   "x": 221.0,
+   "y": 214.0,
+   "kind": "station",
+   "station": "Fasanvej",
+   "between": null,
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "preview_number": 3
+  },
+  {
+   "led": 57,
+   "x": 201.0,
+   "y": 196.0,
+   "kind": "station",
+   "station": "Peter Bangsvej",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 87
+  },
+  {
+   "led": 58,
+   "x": 206.0,
+   "y": 189.04,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Langgade",
+    "Peter Bangsvej"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 216
+  },
+  {
+   "led": 59,
+   "x": 206.0,
+   "y": 180.0,
+   "kind": "station",
+   "station": "Langgade",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 88
+  },
+  {
+   "led": 60,
+   "x": 213.59,
+   "y": 168.41,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Langgade",
+    "Valby"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 217
+  },
+  {
+   "led": 61,
+   "x": 209.0,
+   "y": 158.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Danshøj",
+    "Valby"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 197
+  },
+  {
+   "led": 62,
+   "x": 224.0,
+   "y": 158.0,
+   "kind": "station",
+   "station": "Valby",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx",
+    "C",
+    "H"
+   ],
+   "preview_number": 70
+  },
+  {
+   "led": 63,
+   "x": 236.0,
+   "y": 158.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Carlsberg",
+    "Valby"
+   ],
+   "lines": [
+    "B",
+    "Bx",
+    "C",
+    "H"
+   ],
+   "preview_number": 198
+  },
+  {
+   "led": 64,
+   "x": 248.0,
+   "y": 158.0,
+   "kind": "station",
+   "station": "Carlsberg",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx",
+    "C",
+    "H"
+   ],
+   "preview_number": 71
+  },
+  {
+   "led": 65,
+   "x": 244.0,
+   "y": 176.76,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Enghave Plads",
+    "Frederiksberg Allé"
+   ],
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 132
+  },
+  {
+   "led": 66,
+   "x": 256.0,
+   "y": 170.0,
+   "kind": "station",
+   "station": "Enghave Plads",
+   "between": null,
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 34
+  },
+  {
+   "led": 67,
+   "x": 269.51,
+   "y": 182.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Enghave Plads",
+    "København H"
+   ],
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 146
+  },
+  {
+   "led": 68,
+   "x": 280.0,
+   "y": 174.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Dybbølsbro",
+    "København H"
+   ],
+   "lines": [
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E",
+    "H"
+   ],
+   "preview_number": 186
+  },
+  {
+   "led": 69,
+   "x": 272.0,
+   "y": 166.0,
+   "kind": "station",
+   "station": "Dybbølsbro",
+   "between": null,
+   "lines": [
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E",
+    "H"
+   ],
+   "preview_number": 60
+  },
+  {
+   "led": 70,
+   "x": 268.83,
+   "y": 154.83,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Dybbølsbro",
+    "Sydhavn"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 185
+  },
+  {
+   "led": 71,
+   "x": 261.66,
+   "y": 158.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Carlsberg",
+    "Dybbølsbro"
+   ],
+   "lines": [
+    "B",
+    "Bx",
+    "C",
+    "H"
+   ],
+   "preview_number": 199
+  },
+  {
+   "led": 72,
+   "x": 260.0,
+   "y": 146.0,
+   "kind": "station",
+   "station": "Sydhavn",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 59
+  },
+  {
+   "led": 73,
+   "x": 249.66,
+   "y": 138.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Sjælør",
+    "Sydhavn"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 184
+  },
+  {
+   "led": 74,
+   "x": 236.0,
+   "y": 138.0,
+   "kind": "station",
+   "station": "Sjælør",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 58
+  },
+  {
+   "led": 75,
+   "x": 218.34,
+   "y": 138.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "København Syd",
+    "Sjælør"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 183
+  },
+  {
+   "led": 76,
+   "x": 219.66,
+   "y": 130.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "København Syd",
+    "Mozarts Plads"
+   ],
+   "lines": [
+    "M4"
+   ],
+   "preview_number": 151
+  },
+  {
+   "led": 77,
+   "x": 232.0,
+   "y": 122.0,
+   "kind": "station",
+   "station": "Mozarts Plads",
+   "between": null,
+   "lines": [
+    "M4"
+   ],
+   "preview_number": 32
+  },
+  {
+   "led": 78,
+   "x": 242.0,
+   "y": 122.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Mozarts Plads",
+    "Sluseholmen"
+   ],
+   "lines": [
+    "M4"
+   ],
+   "preview_number": 161
+  },
+  {
+   "led": 79,
+   "x": 252.0,
+   "y": 122.0,
+   "kind": "station",
+   "station": "Sluseholmen",
+   "between": null,
+   "lines": [
+    "M4"
+   ],
+   "preview_number": 31
+  },
+  {
+   "led": 80,
+   "x": 268.17,
+   "y": 130.17,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Enghave Brygge",
+    "Sluseholmen"
+   ],
+   "lines": [
+    "M4"
+   ],
+   "preview_number": 131
+  },
+  {
+   "led": 81,
+   "x": 282.0,
+   "y": 144.0,
+   "kind": "station",
+   "station": "Enghave Brygge",
+   "between": null,
+   "lines": [
+    "M4"
+   ],
+   "preview_number": 30
+  },
+  {
+   "led": 82,
+   "x": 288.0,
+   "y": 150.76,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Enghave Brygge",
+    "Havneholmen"
+   ],
+   "lines": [
+    "M4"
+   ],
+   "preview_number": 141
+  },
+  {
+   "led": 83,
+   "x": 288.0,
+   "y": 160.0,
+   "kind": "station",
+   "station": "Havneholmen",
+   "between": null,
+   "lines": [
+    "M4"
+   ],
+   "preview_number": 29
+  },
+  {
+   "led": 84,
+   "x": 288.0,
+   "y": 171.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Havneholmen",
+    "København H"
+   ],
+   "lines": [
+    "M4"
+   ],
+   "preview_number": 147
+  },
+  {
+   "led": 85,
+   "x": 288.0,
+   "y": 182.0,
+   "kind": "station",
+   "station": "København H",
+   "between": null,
+   "lines": [
+    "M3",
+    "M4",
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E",
+    "H"
+   ],
+   "preview_number": 28
+  },
+  {
+   "led": 86,
+   "x": 288.0,
+   "y": 194.24,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "København H",
+    "Vesterport"
+   ],
+   "lines": [
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E",
+    "H"
+   ],
+   "preview_number": 187
+  },
+  {
+   "led": 87,
+   "x": 295.41,
+   "y": 189.41,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "København H",
+    "Rådhuspladsen"
+   ],
+   "lines": [
+    "M3",
+    "M4"
+   ],
+   "preview_number": 159
+  },
+  {
+   "led": 88,
+   "x": 304.0,
+   "y": 194.0,
+   "kind": "station",
+   "station": "Rådhuspladsen",
+   "between": null,
+   "lines": [
+    "M3",
+    "M4"
+   ],
+   "preview_number": 27
+  },
+  {
+   "led": 89,
+   "x": 313.0,
+   "y": 194.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Gammel Strand",
+    "Rådhuspladsen"
+   ],
+   "lines": [
+    "M3",
+    "M4"
+   ],
+   "preview_number": 140
+  },
+  {
+   "led": 90,
+   "x": 322.0,
+   "y": 194.0,
+   "kind": "station",
+   "station": "Gammel Strand",
+   "between": null,
+   "lines": [
+    "M3",
+    "M4"
+   ],
+   "preview_number": 26
+  },
+  {
+   "led": 91,
+   "x": 333.17,
+   "y": 197.17,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Gammel Strand",
+    "Kongens Nytorv"
+   ],
+   "lines": [
+    "M3",
+    "M4"
+   ],
+   "preview_number": 145
+  },
+  {
+   "led": 92,
+   "x": 344.0,
+   "y": 174.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Christianshavn",
+    "Islands Brygge"
+   ],
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 129
+  },
+  {
+   "led": 93,
+   "x": 340.0,
+   "y": 162.0,
+   "kind": "station",
+   "station": "Islands Brygge",
+   "between": null,
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 9
+  },
+  {
+   "led": 94,
+   "x": 340.0,
+   "y": 152.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "DR Byen",
+    "Islands Brygge"
+   ],
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 142
+  },
+  {
+   "led": 95,
+   "x": 340.0,
+   "y": 123.0,
+   "kind": "station",
+   "station": "Sundby",
+   "between": null,
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 11
+  },
+  {
+   "led": 96,
+   "x": 340.0,
+   "y": 113.5,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Bella Center",
+    "Sundby"
+   ],
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 162
+  },
+  {
+   "led": 97,
+   "x": 340.0,
+   "y": 104.0,
+   "kind": "station",
+   "station": "Bella Center",
+   "between": null,
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 12
+  },
+  {
+   "led": 98,
+   "x": 340.0,
+   "y": 75.5,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Vestamager",
+    "Ørestad"
+   ],
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 166
+  },
+  {
+   "led": 99,
+   "x": 340.0,
+   "y": 66.0,
+   "kind": "station",
+   "station": "Vestamager",
+   "between": null,
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 14
+  },
+  {
+   "led": 100,
+   "x": 340.0,
+   "y": 85.0,
+   "kind": "station",
+   "station": "Ørestad",
+   "between": null,
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 13
+  },
+  {
+   "led": 101,
+   "x": 340.0,
+   "y": 94.5,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Bella Center",
+    "Ørestad"
+   ],
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 127
+  },
+  {
+   "led": 102,
+   "x": 340.0,
+   "y": 132.5,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "DR Byen",
+    "Sundby"
+   ],
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 130
+  },
+  {
+   "led": 103,
+   "x": 340.0,
+   "y": 142.0,
+   "kind": "station",
+   "station": "DR Byen",
+   "between": null,
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 10
+  },
+  {
+   "led": 104,
+   "x": 375.17,
+   "y": 164.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Amagerbro",
+    "Lergravsparken"
+   ],
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 126
+  },
+  {
+   "led": 105,
+   "x": 413.0,
+   "y": 149.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Amager Strand",
+    "Øresund"
+   ],
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 167
+  },
+  {
+   "led": 106,
+   "x": 426.0,
+   "y": 111.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Femøren",
+    "Kastrup"
+   ],
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 134
+  },
+  {
+   "led": 107,
+   "x": 426.0,
+   "y": 93.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Kastrup",
+    "Københavns Lufthavn"
+   ],
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 143
+  },
+  {
+   "led": 108,
+   "x": 426.0,
+   "y": 84.0,
+   "kind": "station",
+   "station": "Københavns Lufthavn",
+   "between": null,
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 21
+  },
+  {
+   "led": 109,
+   "x": 426.0,
+   "y": 102.0,
+   "kind": "station",
+   "station": "Kastrup",
+   "between": null,
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 20
+  },
+  {
+   "led": 110,
+   "x": 426.0,
+   "y": 120.0,
+   "kind": "station",
+   "station": "Femøren",
+   "between": null,
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 19
+  },
+  {
+   "led": 111,
+   "x": 426.0,
+   "y": 132.24,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Amager Strand",
+    "Femøren"
+   ],
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 125
+  },
+  {
+   "led": 112,
+   "x": 420.0,
+   "y": 142.0,
+   "kind": "station",
+   "station": "Amager Strand",
+   "between": null,
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 18
+  },
+  {
+   "led": 113,
+   "x": 406.0,
+   "y": 156.0,
+   "kind": "station",
+   "station": "Øresund",
+   "between": null,
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 17
+  },
+  {
+   "led": 114,
+   "x": 397.66,
+   "y": 164.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Lergravsparken",
+    "Øresund"
+   ],
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 148
+  },
+  {
+   "led": 115,
+   "x": 386.0,
+   "y": 164.0,
+   "kind": "station",
+   "station": "Lergravsparken",
+   "between": null,
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 16
+  },
+  {
+   "led": 116,
+   "x": 366.0,
+   "y": 168.0,
+   "kind": "station",
+   "station": "Amagerbro",
+   "between": null,
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 15
+  },
+  {
+   "led": 117,
+   "x": 357.0,
+   "y": 177.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Amagerbro",
+    "Christianshavn"
+   ],
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 128
+  },
+  {
+   "led": 118,
+   "x": 348.0,
+   "y": 186.0,
+   "kind": "station",
+   "station": "Christianshavn",
+   "between": null,
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "preview_number": 8
+  },
+  {
+   "led": 119,
+   "x": 348.0,
+   "y": 197.24,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Christianshavn",
+    "Kongens Nytorv"
+   ],
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "preview_number": 144
+  },
+  {
+   "led": 120,
+   "x": 342.0,
+   "y": 206.0,
+   "kind": "station",
+   "station": "Kongens Nytorv",
+   "between": null,
+   "lines": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+   ],
+   "preview_number": 7
+  },
+  {
+   "led": 121,
+   "x": 353.41,
+   "y": 217.41,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Kongens Nytorv",
+    "Marmorkirken"
+   ],
+   "lines": [
+    "M3",
+    "M4"
+   ],
+   "preview_number": 150
+  },
+  {
+   "led": 122,
+   "x": 362.0,
+   "y": 230.0,
+   "kind": "station",
+   "station": "Marmorkirken",
+   "between": null,
+   "lines": [
+    "M3",
+    "M4"
+   ],
+   "preview_number": 25
+  },
+  {
+   "led": 123,
+   "x": 355.0,
+   "y": 237.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Marmorkirken",
+    "Østerport"
+   ],
+   "lines": [
+    "M3",
+    "M4"
+   ],
+   "preview_number": 168
+  },
+  {
+   "led": 124,
+   "x": 348.0,
+   "y": 244.0,
+   "kind": "station",
+   "station": "Østerport",
+   "between": null,
+   "lines": [
+    "M3",
+    "M4",
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E",
+    "H"
+   ],
+   "preview_number": 24
+  },
+  {
+   "led": 125,
+   "x": 327.95,
+   "y": 237.95,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Nørreport",
+    "Østerport"
+   ],
+   "lines": [
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E",
+    "H"
+   ],
+   "preview_number": 189
+  },
+  {
+   "led": 126,
+   "x": 329.05,
+   "y": 218.95,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Kongens Nytorv",
+    "Nørreport"
+   ],
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "preview_number": 156
+  },
+  {
+   "led": 127,
+   "x": 312.0,
+   "y": 222.0,
+   "kind": "station",
+   "station": "Nørreport",
+   "between": null,
+   "lines": [
+    "M1",
+    "M2",
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E",
+    "H"
+   ],
+   "preview_number": 6
+  },
+  {
+   "led": 128,
+   "x": 303.0,
+   "y": 213.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Nørreport",
+    "Vesterport"
+   ],
+   "lines": [
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E",
+    "H"
+   ],
+   "preview_number": 188
+  },
+  {
+   "led": 129,
+   "x": 294.0,
+   "y": 204.0,
+   "kind": "station",
+   "station": "Vesterport",
+   "between": null,
+   "lines": [
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E",
+    "H"
+   ],
+   "preview_number": 61
+  },
+  {
+   "led": 130,
+   "x": 292.83,
+   "y": 220.83,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Forum",
+    "Nørreport"
+   ],
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "preview_number": 136
+  },
+  {
+   "led": 131,
+   "x": 276.0,
+   "y": 214.0,
+   "kind": "station",
+   "station": "Forum",
+   "between": null,
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "preview_number": 5
+  },
+  {
+   "led": 132,
+   "x": 260.0,
+   "y": 214.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Forum",
+    "Frederiksberg"
+   ],
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "preview_number": 138
+  },
+  {
+   "led": 133,
+   "x": 244.0,
+   "y": 192.0,
+   "kind": "station",
+   "station": "Frederiksberg Allé",
+   "between": null,
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 35
+  },
+  {
+   "led": 134,
+   "x": 244.0,
+   "y": 203.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Frederiksberg",
+    "Frederiksberg Allé"
+   ],
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 139
+  },
+  {
+   "led": 135,
+   "x": 232.5,
+   "y": 214.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Fasanvej",
+    "Frederiksberg"
+   ],
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "preview_number": 133
+  },
+  {
+   "led": 136,
+   "x": 244.0,
+   "y": 214.0,
+   "kind": "station",
+   "station": "Frederiksberg",
+   "between": null,
+   "lines": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "preview_number": 4
+  },
+  {
+   "led": 137,
+   "x": 244.0,
+   "y": 224.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Aksel Møllers Have",
+    "Frederiksberg"
+   ],
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 137
+  },
+  {
+   "led": 138,
+   "x": 244.0,
+   "y": 234.0,
+   "kind": "station",
+   "station": "Aksel Møllers Have",
+   "between": null,
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 36
+  },
+  {
+   "led": 139,
+   "x": 248.59,
+   "y": 242.59,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Aksel Møllers Have",
+    "Nuuks Plads"
+   ],
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 124
+  },
+  {
+   "led": 140,
+   "x": 256.0,
+   "y": 250.0,
+   "kind": "station",
+   "station": "Nuuks Plads",
+   "between": null,
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 37
+  },
+  {
+   "led": 141,
+   "x": 260.0,
+   "y": 256.17,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Nuuks Plads",
+    "Nørrebros Runddel"
+   ],
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 153
+  },
+  {
+   "led": 142,
+   "x": 260.0,
+   "y": 264.0,
+   "kind": "station",
+   "station": "Nørrebros Runddel",
+   "between": null,
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 38
+  },
+  {
+   "led": 143,
+   "x": 254.41,
+   "y": 273.59,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Nørrebro",
+    "Nørrebros Runddel"
+   ],
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 155
+  },
+  {
+   "led": 144,
+   "x": 254.83,
+   "y": 290.83,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Nørrebro",
+    "Skjolds Plads"
+   ],
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 154
+  },
+  {
+   "led": 145,
+   "x": 266.0,
+   "y": 294.0,
+   "kind": "station",
+   "station": "Skjolds Plads",
+   "between": null,
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 40
+  },
+  {
+   "led": 146,
+   "x": 277.46,
+   "y": 295.46,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Skjolds Plads",
+    "Vibenshus Runddel"
+   ],
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 160
+  },
+  {
+   "led": 147,
+   "x": 286.0,
+   "y": 304.0,
+   "kind": "station",
+   "station": "Vibenshus Runddel",
+   "between": null,
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 41
+  },
+  {
+   "led": 148,
+   "x": 294.17,
+   "y": 308.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Poul Henningsens Plads",
+    "Vibenshus Runddel"
+   ],
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 165
+  },
+  {
+   "led": 149,
+   "x": 304.0,
+   "y": 308.0,
+   "kind": "station",
+   "station": "Poul Henningsens Plads",
+   "between": null,
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 42
+  },
+  {
+   "led": 150,
+   "x": 321.83,
+   "y": 300.17,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Poul Henningsens Plads",
+    "Trianglen"
+   ],
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 158
+  },
+  {
+   "led": 151,
+   "x": 324.0,
+   "y": 280.0,
+   "kind": "station",
+   "station": "Trianglen",
+   "between": null,
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 43
+  },
+  {
+   "led": 152,
+   "x": 331.76,
+   "y": 260.24,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Trianglen",
+    "Østerport"
+   ],
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 163
+  },
+  {
+   "led": 153,
+   "x": 344.0,
+   "y": 268.07,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Nordhavn",
+    "Østerport"
+   ],
+   "lines": [
+    "M4",
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E"
+   ],
+   "preview_number": 152
+  },
+  {
+   "led": 154,
+   "x": 358.0,
+   "y": 288.0,
+   "kind": "station",
+   "station": "Nordhavn",
+   "between": null,
+   "lines": [
+    "M4",
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E"
+   ],
+   "preview_number": 23
+  },
+  {
+   "led": 155,
+   "x": 367.0,
+   "y": 297.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Nordhavn",
+    "Orientkaj"
+   ],
+   "lines": [
+    "M4"
+   ],
+   "preview_number": 157
+  },
+  {
+   "led": 156,
+   "x": 376.0,
+   "y": 306.0,
+   "kind": "station",
+   "station": "Orientkaj",
+   "between": null,
+   "lines": [
+    "M4"
+   ],
+   "preview_number": 22
+  },
+  {
+   "led": 157,
+   "x": 348.95,
+   "y": 311.05,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Nordhavn",
+    "Svanemøllen"
+   ],
+   "lines": [
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E"
+   ],
+   "preview_number": 230
+  },
+  {
+   "led": 158,
+   "x": 330.0,
+   "y": 330.0,
+   "kind": "station",
+   "station": "Svanemøllen",
+   "between": null,
+   "lines": [
+    "A",
+    "B",
+    "Bx",
+    "C",
+    "E"
+   ],
+   "preview_number": 101
+  },
+  {
+   "led": 159,
+   "x": 298.0,
+   "y": 330.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Ryparken",
+    "Svanemøllen"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 229
+  },
+  {
+   "led": 160,
+   "x": 282.0,
+   "y": 346.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Hellerup",
+    "Ryparken"
+   ],
+   "lines": [
+    "F"
+   ],
+   "preview_number": 247
+  },
+  {
+   "led": 161,
+   "x": 314.0,
+   "y": 346.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Hellerup",
+    "Svanemøllen"
+   ],
+   "lines": [
+    "A",
+    "C",
+    "E"
+   ],
+   "preview_number": 243
+  },
+  {
+   "led": 162,
+   "x": 321.0,
+   "y": 385.0,
+   "kind": "station",
+   "station": "Ordrup",
+   "between": null,
+   "lines": [
+    "C",
+    "F"
+   ],
+   "preview_number": 116
+  },
+  {
+   "led": 163,
+   "x": 326.0,
+   "y": 390.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Klampenborg",
+    "Ordrup"
+   ],
+   "lines": [
+    "C",
+    "F"
+   ],
+   "preview_number": 244
+  },
+  {
+   "led": 164,
+   "x": 331.0,
+   "y": 395.0,
+   "kind": "station",
+   "station": "Klampenborg",
+   "between": null,
+   "lines": [
+    "C",
+    "F"
+   ],
+   "preview_number": 115
+  },
+  {
+   "led": 165,
+   "x": 316.0,
+   "y": 380.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Charlottenlund",
+    "Ordrup"
+   ],
+   "lines": [
+    "C",
+    "F"
+   ],
+   "preview_number": 245
+  },
+  {
+   "led": 166,
+   "x": 311.0,
+   "y": 375.0,
+   "kind": "station",
+   "station": "Charlottenlund",
+   "between": null,
+   "lines": [
+    "C",
+    "F"
+   ],
+   "preview_number": 117
+  },
+  {
+   "led": 167,
+   "x": 304.5,
+   "y": 368.5,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Charlottenlund",
+    "Hellerup"
+   ],
+   "lines": [
+    "C",
+    "F"
+   ],
+   "preview_number": 246
+  },
+  {
+   "led": 168,
+   "x": 298.0,
+   "y": 362.0,
+   "kind": "station",
+   "station": "Hellerup",
+   "between": null,
+   "lines": [
+    "A",
+    "C",
+    "E",
+    "F"
+   ],
+   "preview_number": 114
+  },
+  {
+   "led": 169,
+   "x": 293.0,
+   "y": 367.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Bernstorffsvej",
+    "Hellerup"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 242
+  },
+  {
+   "led": 170,
+   "x": 288.0,
+   "y": 372.0,
+   "kind": "station",
+   "station": "Bernstorffsvej",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 113
+  },
+  {
+   "led": 171,
+   "x": 283.0,
+   "y": 377.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Bernstorffsvej",
+    "Gentofte"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 241
+  },
+  {
+   "led": 172,
+   "x": 278.0,
+   "y": 382.0,
+   "kind": "station",
+   "station": "Gentofte",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 112
+  },
+  {
+   "led": 173,
+   "x": 273.0,
+   "y": 387.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Gentofte",
+    "Jægersborg"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 240
+  },
+  {
+   "led": 174,
+   "x": 268.0,
+   "y": 392.0,
+   "kind": "station",
+   "station": "Jægersborg",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 111
+  },
+  {
+   "led": 175,
+   "x": 263.0,
+   "y": 397.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Jægersborg",
+    "Lyngby"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 239
+  },
+  {
+   "led": 176,
+   "x": 258.0,
+   "y": 402.0,
+   "kind": "station",
+   "station": "Lyngby",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 110
+  },
+  {
+   "led": 177,
+   "x": 253.0,
+   "y": 407.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Lyngby",
+    "Sorgenfri"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 238
+  },
+  {
+   "led": 178,
+   "x": 248.0,
+   "y": 412.0,
+   "kind": "station",
+   "station": "Sorgenfri",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 109
+  },
+  {
+   "led": 179,
+   "x": 243.0,
+   "y": 417.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Sorgenfri",
+    "Virum"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 237
+  },
+  {
+   "led": 180,
+   "x": 238.0,
+   "y": 422.0,
+   "kind": "station",
+   "station": "Virum",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 108
+  },
+  {
+   "led": 181,
+   "x": 233.0,
+   "y": 427.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Holte",
+    "Virum"
+   ],
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 236
+  },
+  {
+   "led": 182,
+   "x": 228.0,
+   "y": 432.0,
+   "kind": "station",
+   "station": "Holte",
+   "between": null,
+   "lines": [
+    "A",
+    "E"
+   ],
+   "preview_number": 107
+  },
+  {
+   "led": 183,
+   "x": 219.83,
+   "y": 436.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Birkerød",
+    "Holte"
+   ],
+   "lines": [
+    "A"
+   ],
+   "preview_number": 235
+  },
+  {
+   "led": 184,
+   "x": 210.0,
+   "y": 436.0,
+   "kind": "station",
+   "station": "Birkerød",
+   "between": null,
+   "lines": [
+    "A"
+   ],
+   "preview_number": 106
+  },
+  {
+   "led": 185,
+   "x": 202.0,
+   "y": 436.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Birkerød",
+    "Høvelte"
+   ],
+   "lines": [
+    "A"
+   ],
+   "preview_number": 234
+  },
+  {
+   "led": 186,
+   "x": 194.0,
+   "y": 436.0,
+   "kind": "station",
+   "station": "Høvelte",
+   "between": null,
+   "lines": [
+    "A"
+   ],
+   "preview_number": 105
+  },
+  {
+   "led": 187,
+   "x": 186.0,
+   "y": 436.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Allerød",
+    "Høvelte"
+   ],
+   "lines": [
+    "A"
+   ],
+   "preview_number": 233
+  },
+  {
+   "led": 188,
+   "x": 178.0,
+   "y": 436.0,
+   "kind": "station",
+   "station": "Allerød",
+   "between": null,
+   "lines": [
+    "A"
+   ],
+   "preview_number": 104
+  },
+  {
+   "led": 189,
+   "x": 170.0,
+   "y": 436.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Allerød",
+    "Favrholm"
+   ],
+   "lines": [
+    "A"
+   ],
+   "preview_number": 232
+  },
+  {
+   "led": 190,
+   "x": 162.0,
+   "y": 436.0,
+   "kind": "station",
+   "station": "Favrholm",
+   "between": null,
+   "lines": [
+    "A"
+   ],
+   "preview_number": 103
+  },
+  {
+   "led": 191,
+   "x": 154.0,
+   "y": 436.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Favrholm",
+    "Hillerød"
+   ],
+   "lines": [
+    "A"
+   ],
+   "preview_number": 231
+  },
+  {
+   "led": 192,
+   "x": 146.0,
+   "y": 436.0,
+   "kind": "station",
+   "station": "Hillerød",
+   "between": null,
+   "lines": [
+    "A"
+   ],
+   "preview_number": 102
+  },
+  {
+   "led": 193,
+   "x": 108.0,
+   "y": 426.0,
+   "kind": "station",
+   "station": "Farum",
+   "between": null,
+   "lines": [
+    "B"
+   ],
+   "preview_number": 89
+  },
+  {
+   "led": 194,
+   "x": 108.0,
+   "y": 416.17,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Farum",
+    "Værløse"
+   ],
+   "lines": [
+    "B"
+   ],
+   "preview_number": 218
+  },
+  {
+   "led": 195,
+   "x": 112.0,
+   "y": 408.0,
+   "kind": "station",
+   "station": "Værløse",
+   "between": null,
+   "lines": [
+    "B"
+   ],
+   "preview_number": 90
+  },
+  {
+   "led": 196,
+   "x": 118.0,
+   "y": 402.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Hareskov",
+    "Værløse"
+   ],
+   "lines": [
+    "B"
+   ],
+   "preview_number": 219
+  },
+  {
+   "led": 197,
+   "x": 124.0,
+   "y": 396.0,
+   "kind": "station",
+   "station": "Hareskov",
+   "between": null,
+   "lines": [
+    "B"
+   ],
+   "preview_number": 91
+  },
+  {
+   "led": 198,
+   "x": 132.12,
+   "y": 387.88,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Hareskov",
+    "Skovbrynet"
+   ],
+   "lines": [
+    "B"
+   ],
+   "preview_number": 220
+  },
+  {
+   "led": 199,
+   "x": 142.0,
+   "y": 384.0,
+   "kind": "station",
+   "station": "Skovbrynet",
+   "between": null,
+   "lines": [
+    "B"
+   ],
+   "preview_number": 92
+  },
+  {
+   "led": 200,
+   "x": 150.5,
+   "y": 384.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Bagsværd",
+    "Skovbrynet"
+   ],
+   "lines": [
+    "B"
+   ],
+   "preview_number": 221
+  },
+  {
+   "led": 201,
+   "x": 159.0,
+   "y": 384.0,
+   "kind": "station",
+   "station": "Bagsværd",
+   "between": null,
+   "lines": [
+    "B"
+   ],
+   "preview_number": 93
+  },
+  {
+   "led": 202,
+   "x": 167.5,
+   "y": 384.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Bagsværd",
+    "Stengården"
+   ],
+   "lines": [
+    "B"
+   ],
+   "preview_number": 222
+  },
+  {
+   "led": 203,
+   "x": 176.0,
+   "y": 384.0,
+   "kind": "station",
+   "station": "Stengården",
+   "between": null,
+   "lines": [
+    "B"
+   ],
+   "preview_number": 94
+  },
+  {
+   "led": 204,
+   "x": 184.83,
+   "y": 384.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Buddinge",
+    "Stengården"
+   ],
+   "lines": [
+    "B"
+   ],
+   "preview_number": 223
+  },
+  {
+   "led": 205,
+   "x": 192.0,
+   "y": 380.0,
+   "kind": "station",
+   "station": "Buddinge",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 95
+  },
+  {
+   "led": 206,
+   "x": 198.0,
+   "y": 374.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Buddinge",
+    "Kildebakke"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 224
+  },
+  {
+   "led": 207,
+   "x": 204.0,
+   "y": 368.0,
+   "kind": "station",
+   "station": "Kildebakke",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 96
+  },
+  {
+   "led": 208,
+   "x": 210.0,
+   "y": 362.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Kildebakke",
+    "Vangede"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 225
+  },
+  {
+   "led": 209,
+   "x": 216.0,
+   "y": 356.0,
+   "kind": "station",
+   "station": "Vangede",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 97
+  },
+  {
+   "led": 210,
+   "x": 222.0,
+   "y": 350.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Dyssegård",
+    "Vangede"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 226
+  },
+  {
+   "led": 211,
+   "x": 228.0,
+   "y": 344.0,
+   "kind": "station",
+   "station": "Dyssegård",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 98
+  },
+  {
+   "led": 212,
+   "x": 236.77,
+   "y": 335.23,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Dyssegård",
+    "Emdrup"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 227
+  },
+  {
+   "led": 213,
+   "x": 247.0,
+   "y": 330.0,
+   "kind": "station",
+   "station": "Emdrup",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 99
+  },
+  {
+   "led": 214,
+   "x": 256.5,
+   "y": 330.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Emdrup",
+    "Ryparken"
+   ],
+   "lines": [
+    "B",
+    "Bx"
+   ],
+   "preview_number": 228
+  },
+  {
+   "led": 215,
+   "x": 266.0,
+   "y": 330.0,
+   "kind": "station",
+   "station": "Ryparken",
+   "between": null,
+   "lines": [
+    "B",
+    "Bx",
+    "F"
+   ],
+   "preview_number": 100
+  },
+  {
+   "led": 216,
+   "x": 253.17,
+   "y": 317.17,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Bispebjerg",
+    "Ryparken"
+   ],
+   "lines": [
+    "F"
+   ],
+   "preview_number": 248
+  },
+  {
+   "led": 217,
+   "x": 246.0,
+   "y": 302.0,
+   "kind": "station",
+   "station": "Bispebjerg",
+   "between": null,
+   "lines": [
+    "F"
+   ],
+   "preview_number": 118
+  },
+  {
+   "led": 218,
+   "x": 246.0,
+   "y": 292.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Bispebjerg",
+    "Nørrebro"
+   ],
+   "lines": [
+    "F"
+   ],
+   "preview_number": 249
+  },
+  {
+   "led": 219,
+   "x": 246.0,
+   "y": 282.0,
+   "kind": "station",
+   "station": "Nørrebro",
+   "between": null,
+   "lines": [
+    "M3",
+    "F"
+   ],
+   "preview_number": 39
+  },
+  {
+   "led": 220,
+   "x": 234.5,
+   "y": 270.5,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Fuglebakken",
+    "Nørrebro"
+   ],
+   "lines": [
+    "F"
+   ],
+   "preview_number": 250
+  },
+  {
+   "led": 221,
+   "x": 223.0,
+   "y": 259.0,
+   "kind": "station",
+   "station": "Fuglebakken",
+   "between": null,
+   "lines": [
+    "F"
+   ],
+   "preview_number": 119
+  },
+  {
+   "led": 222,
+   "x": 211.5,
+   "y": 247.5,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Fuglebakken",
+    "Grøndal"
+   ],
+   "lines": [
+    "F"
+   ],
+   "preview_number": 251
+  },
+  {
+   "led": 223,
+   "x": 200.0,
+   "y": 236.0,
+   "kind": "station",
+   "station": "Grøndal",
+   "between": null,
+   "lines": [
+    "F"
+   ],
+   "preview_number": 120
+  },
+  {
+   "led": 224,
+   "x": 189.73,
+   "y": 225.73,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Flintholm",
+    "Grøndal"
+   ],
+   "lines": [
+    "F"
+   ],
+   "preview_number": 252
+  },
+  {
+   "led": 225,
+   "x": 183.0,
+   "y": 214.0,
+   "kind": "station",
+   "station": "Flintholm",
+   "between": null,
+   "lines": [
+    "M1",
+    "M2",
+    "C",
+    "F",
+    "H"
+   ],
+   "preview_number": 1
+  },
+  {
+   "led": 226,
+   "x": 173.5,
+   "y": 214.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Flintholm",
+    "Vanløse"
+   ],
+   "lines": [
+    "M1",
+    "M2",
+    "C",
+    "H"
+   ],
+   "preview_number": 164
+  },
+  {
+   "led": 227,
+   "x": 164.0,
+   "y": 214.0,
+   "kind": "station",
+   "station": "Vanløse",
+   "between": null,
+   "lines": [
+    "M1",
+    "M2",
+    "C",
+    "H"
+   ],
+   "preview_number": 0
+  },
+  {
+   "led": 228,
+   "x": 158.0,
+   "y": 220.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Jyllingevej",
+    "Vanløse"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 214
+  },
+  {
+   "led": 229,
+   "x": 152.0,
+   "y": 226.0,
+   "kind": "station",
+   "station": "Jyllingevej",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 86
+  },
+  {
+   "led": 230,
+   "x": 147.0,
+   "y": 231.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Islev",
+    "Jyllingevej"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 213
+  },
+  {
+   "led": 231,
+   "x": 142.0,
+   "y": 236.0,
+   "kind": "station",
+   "station": "Islev",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 85
+  },
+  {
+   "led": 232,
+   "x": 137.0,
+   "y": 241.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Husum",
+    "Islev"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 212
+  },
+  {
+   "led": 233,
+   "x": 132.0,
+   "y": 246.0,
+   "kind": "station",
+   "station": "Husum",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 84
+  },
+  {
+   "led": 234,
+   "x": 127.0,
+   "y": 251.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Herlev",
+    "Husum"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 211
+  },
+  {
+   "led": 235,
+   "x": 122.0,
+   "y": 256.0,
+   "kind": "station",
+   "station": "Herlev",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 83
+  },
+  {
+   "led": 236,
+   "x": 113.24,
+   "y": 262.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Herlev",
+    "Skovlunde"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 210
+  },
+  {
+   "led": 237,
+   "x": 102.0,
+   "y": 262.0,
+   "kind": "station",
+   "station": "Skovlunde",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 82
+  },
+  {
+   "led": 238,
+   "x": 94.0,
+   "y": 262.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Malmparken",
+    "Skovlunde"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 209
+  },
+  {
+   "led": 239,
+   "x": 86.0,
+   "y": 262.0,
+   "kind": "station",
+   "station": "Malmparken",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 81
+  },
+  {
+   "led": 240,
+   "x": 78.0,
+   "y": 262.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Ballerup",
+    "Malmparken"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 208
+  },
+  {
+   "led": 241,
+   "x": 70.0,
+   "y": 262.0,
+   "kind": "station",
+   "station": "Ballerup",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 80
+  },
+  {
+   "led": 242,
+   "x": 62.0,
+   "y": 262.0,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Ballerup",
+    "Måløv"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 207
+  },
+  {
+   "led": 243,
+   "x": 54.0,
+   "y": 262.0,
+   "kind": "station",
+   "station": "Måløv",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 79
+  },
+  {
+   "led": 244,
+   "x": 47.91,
+   "y": 264.09,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Kildedal",
+    "Måløv"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 206
+  },
+  {
+   "led": 245,
+   "x": 43.0,
+   "y": 269.0,
+   "kind": "station",
+   "station": "Kildedal",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 78
+  },
+  {
+   "led": 246,
+   "x": 37.5,
+   "y": 274.5,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Kildedal",
+    "Veksø"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 205
+  },
+  {
+   "led": 247,
+   "x": 32.0,
+   "y": 280.0,
+   "kind": "station",
+   "station": "Veksø",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 77
+  },
+  {
+   "led": 248,
+   "x": 30.0,
+   "y": 287.09,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Stenløse",
+    "Veksø"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 204
+  },
+  {
+   "led": 249,
+   "x": 30.0,
+   "y": 295.0,
+   "kind": "station",
+   "station": "Stenløse",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 76
+  },
+  {
+   "led": 250,
+   "x": 30.0,
+   "y": 302.5,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Egedal",
+    "Stenløse"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 203
+  },
+  {
+   "led": 251,
+   "x": 30.0,
+   "y": 310.0,
+   "kind": "station",
+   "station": "Egedal",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 75
+  },
+  {
+   "led": 252,
+   "x": 30.0,
+   "y": 317.5,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Egedal",
+    "Ølstykke"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 202
+  },
+  {
+   "led": 253,
+   "x": 30.0,
+   "y": 325.0,
+   "kind": "station",
+   "station": "Ølstykke",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 74
+  },
+  {
+   "led": 254,
+   "x": 30.0,
+   "y": 332.5,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Vinge",
+    "Ølstykke"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 201
+  },
+  {
+   "led": 255,
+   "x": 30.0,
+   "y": 340.0,
+   "kind": "station",
+   "station": "Vinge",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 73
+  },
+  {
+   "led": 256,
+   "x": 30.0,
+   "y": 347.5,
+   "kind": "between",
+   "station": null,
+   "between": [
+    "Frederikssund",
+    "Vinge"
+   ],
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 200
+  },
+  {
+   "led": 257,
+   "x": 30.0,
+   "y": 355.0,
+   "kind": "station",
+   "station": "Frederikssund",
+   "between": null,
+   "lines": [
+    "C",
+    "H"
+   ],
+   "preview_number": 72
+  },
+  {
+   "led": 258,
+   "x": 15,
+   "y": 236,
+   "kind": "key",
+   "line": "M1",
+   "station": null,
+   "between": null,
+   "lines": [
+    "M1"
+   ],
+   "preview_number": 258
+  },
+  {
+   "led": 259,
+   "x": 15,
+   "y": 228,
+   "kind": "key",
+   "line": "M2",
+   "station": null,
+   "between": null,
+   "lines": [
+    "M2"
+   ],
+   "preview_number": 259
+  },
+  {
+   "led": 260,
+   "x": 15,
+   "y": 220,
+   "kind": "key",
+   "line": "M3",
+   "station": null,
+   "between": null,
+   "lines": [
+    "M3"
+   ],
+   "preview_number": 260
+  },
+  {
+   "led": 261,
+   "x": 15,
+   "y": 212,
+   "kind": "key",
+   "line": "M4",
+   "station": null,
+   "between": null,
+   "lines": [
+    "M4"
+   ],
+   "preview_number": 261
+  },
+  {
+   "led": 262,
+   "x": 88,
+   "y": 188,
+   "kind": "key",
+   "line": "H",
+   "station": null,
+   "between": null,
+   "lines": [
+    "H"
+   ],
+   "preview_number": 268
+  },
+  {
+   "led": 263,
+   "x": 88,
+   "y": 196,
+   "kind": "key",
+   "line": "F",
+   "station": null,
+   "between": null,
+   "lines": [
+    "F"
+   ],
+   "preview_number": 267
+  },
+  {
+   "led": 264,
+   "x": 88,
+   "y": 204,
+   "kind": "key",
+   "line": "E",
+   "station": null,
+   "between": null,
+   "lines": [
+    "E"
+   ],
+   "preview_number": 266
+  },
+  {
+   "led": 265,
+   "x": 88,
+   "y": 212,
+   "kind": "key",
+   "line": "C",
+   "station": null,
+   "between": null,
+   "lines": [
+    "C"
+   ],
+   "preview_number": 265
+  },
+  {
+   "led": 266,
+   "x": 88,
+   "y": 220,
+   "kind": "key",
+   "line": "Bx",
+   "station": null,
+   "between": null,
+   "lines": [
+    "Bx"
+   ],
+   "preview_number": 264
+  },
+  {
+   "led": 267,
+   "x": 88,
+   "y": 228,
+   "kind": "key",
+   "line": "B",
+   "station": null,
+   "between": null,
+   "lines": [
+    "B"
+   ],
+   "preview_number": 263
+  },
+  {
+   "led": 268,
+   "x": 88,
+   "y": 236,
+   "kind": "key",
+   "line": "A",
+   "station": null,
+   "between": null,
+   "lines": [
+    "A"
+   ],
+   "preview_number": 262
+  }
+ ]
+}
