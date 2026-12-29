@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>LED map simulator</title>
+<style>
+  body { margin: 0; background: #0b0b0c; color: #d6d6d2; font: 14px/1.45 system-ui, sans-serif; display: flex; flex-wrap: wrap; }
+  #map { flex: 1 1 480px; height: 100vh; min-width: 0; position: relative; }
+  canvas { position: absolute; inset: 0; margin: auto; }
+  aside { flex: 0 1 340px; padding: 20px; box-sizing: border-box; background: #151618; min-height: 100vh; }
+  h1 { font-size: 18px; margin: 0 0 12px; }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0 0 16px; }
+  dt { color: #9a9d9f; } dd { margin: 0; font-variant-numeric: tabular-nums; }
+  button { display: block; width: 100%; margin: 0 0 8px; padding: 9px 12px; text-align: left; font: inherit;
+           color: inherit; background: #25272a; border: 1px solid #4a4e52; border-radius: 6px; cursor: pointer; }
+  button:hover { background: #303336; } button:focus-visible { outline: 2px solid #6fb7e9; }
+  .bad { color: #ff8b76; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 12px/1.5 ui-monospace, monospace; margin: 8px 0 0; }
+  h2 { font-size: 14px; margin: 20px 0 0; }
+</style>
+<div id="map"><canvas></canvas></div>
+<aside>
+  <h1>LED map simulator</h1>
+  <dl>
+    <dt>Time</dt><dd id="time"></dd>
+    <dt>Current</dt><dd id="ma"></dd>
+    <dt>LED updates</dt><dd id="rate"></dd>
+    <dt>Live requests</dt><dd id="requests"></dd>
+    <dt>LED</dt><dd id="name">Point at one</dd>
+  </dl>
+  <button id="wifi"></button>
+  <button id="server"></button>
+  <button id="power">Pull the plug and put it back</button>
+  <h2>What the chip prints</h2>
+  <pre id="log"></pre>
+</aside>
+<script>
+const $ = id => document.getElementById(id), canvas = document.querySelector("canvas"), draw = canvas.getContext("2d");
+let board, scale = 1, before = null;
+
+function paint(leds) {
+  const box = $("map").getBoundingClientRect(), [w, h] = board.size, dpr = devicePixelRatio;
+  scale = Math.min(box.width / w, box.height / h);
+  canvas.width = w * scale * dpr; canvas.height = h * scale * dpr;
+  canvas.style.width = w * scale + "px"; canvas.style.height = h * scale + "px";
+  draw.scale(scale * dpr, scale * dpr);
+  const point = i => [board.at[i][0], h - board.at[i][1]];
+  draw.strokeStyle = "#3b3e42"; draw.lineWidth = 1.4; draw.lineJoin = "round";
+  for (const route of board.routes) {
+    draw.beginPath(); route.forEach(i => draw.lineTo(...point(i))); draw.stroke();
+  }
+  draw.fillStyle = "#d6d6d2"; draw.font = "7px sans-serif"; draw.textBaseline = "middle";
+  for (const [i, line] of Object.entries(board.key)) {
+    const [x, y] = point(i); draw.fillText(line, x + 6, y);
+  }
+  board.at.forEach((_, i) => {
+    const led = leds[i] || [0, 0, 0];
+    // An LED looks far brighter than the same numbers on a screen
+    const [r, g, b] = led.map(v => Math.round(255 * Math.pow(v / 255, 0.45)));
+    draw.fillStyle = r + g + b ? `rgb(${r},${g},${b})` : "#000";
+    draw.beginPath(); draw.arc(...point(i), 2.3, 0, 7); draw.fill();
+  });
+}
+
+canvas.onmousemove = e => {
+  const x = e.offsetX / scale, y = board.size[1] - e.offsetY / scale;
+  let best = 0, near = 1e9;
+  board.at.forEach(([a, b], i) => { const d = Math.hypot(a - x, b - y); if (d < near) { near = d; best = i; } });
+  $("name").textContent = near < 6 ? `${best}, ${board.names[best]}` : "Point at one";
+};
+for (const id of ["wifi", "server", "power"]) $(id).onclick = () => fetch("/" + id, { method: "POST" });
+
+async function next() {
+  try {
+    const s = await (await fetch("/state")).json(), now = performance.now();
+    paint(s.leds);
+    $("time").textContent = s.time;
+    $("ma").textContent = `${(s.ma / 1000).toFixed(2)} A of ${s.limit / 1000} A`;
+    $("ma").className = s.ma > s.limit ? "bad" : "";
+    if (!before || now - before.at > 2000) {
+      if (before) $("rate").textContent = `${Math.round((s.writes - before.writes) / (now - before.at) * 1000)} a second, pin ${s.pin}`;
+      before = { at: now, writes: s.writes };
+    }
+    $("requests").textContent = s.requests;
+    $("wifi").textContent = s.wifi ? "Turn the wifi off" : "Turn the wifi back on";
+    $("server").textContent = s.server ? "Make Transitous stop answering" : "Let Transitous answer again";
+    $("log").textContent = s.log.join("\n");
+    $("log").className = "";
+  } catch (e) { $("log").textContent = "The simulator has stopped."; $("log").className = "bad"; }
+  setTimeout(next, 80);
+}
+fetch("/board").then(r => r.json()).then(b => { board = b; next(); });
+</script>

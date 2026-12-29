@@ -16,16 +16,40 @@ Positions are worked out from departure and arrival times. They are not GPS posi
 
 If the wifi or Transitous fails, the last live answer is used for up to 8 minutes, then the timetable takes over. The board keeps trying and goes back to live times by itself.
 
-## Try it on your computer first
+## Test it before you solder
+
+The simulator runs `chip/main.py`, the same file that goes on the chip, on your computer. It pretends to be the wifi, the clock and the 269 LEDs, and shows in your browser what the LEDs would show.
 
 You need [Python](https://www.python.org/downloads/) 3.9 or newer. Open a terminal in this folder and run:
 
 ```
-python run_on_computer.py
+python run_on_computer.py --recorded
 ```
 
-Then open http://localhost:8000. To see a weekday rush hour, add `--at 2027-01-06T08:00`.
-On a Mac, type `python3` instead of `python` here and below.
+Then open http://localhost:8000. On a Mac, type `python3` instead of `python` here and below.
+
+| Command | What it shows |
+|---|---|
+| `--recorded` | Real live S-trains, recorded on 29 December 2026 from 15:05 to 15:45. No internet needed |
+| nothing added | Now, with your own settings. S-trains are live once `CONTACT` is filled in |
+| `--at 2027-01-06T08:00` | A weekday rush hour, from the timetable |
+| `--wiring-test` | The test you will run on the real LEDs first |
+
+Add `--speed 20` to `--recorded` or `--at` to make time run faster. Add `--strip RGB` to see what LEDs with another colour order do.
+
+Things to try with the buttons on the page:
+
+1. Turn the wifi off. The trains keep moving. After about 8 minutes the S-trains switch to the timetable, and back again when the wifi returns.
+2. Make Transitous stop answering. The same happens, and the chip asks less and less often.
+3. Pull the plug. The trains come back within a few seconds. With the wifi off they can't, because the chip has lost the time: the stations blink until the wifi returns.
+
+**What only the real board can show:**
+
+- that the solder joints, the level shifter and the 5 V supply work
+- the real current. The number on the page is calculated from 20 mA per colour, so measure it
+- the colour order of your LEDs, and how bright they look behind the board
+- how fast the chip is. Your computer is far quicker, so the lights may move less smoothly or pause briefly while the chip fetches data
+- how strong the wifi is where the board stands
 
 ## Settings
 
@@ -82,7 +106,7 @@ After changing `settings.py`, copy it again: `python -m mpremote cp settings.py 
 
 ## Keep it up to date
 
-- **Timetable:** the stored one is the week of 4 January 2027, repeated. Holidays are not in it. The program slows M3 down on purpose: Rejseplanen's file says 23 minutes for a full loop, the metro operator says about 28. Renew it every few months, as `tools/make_timetable.py` explains.
+- **Timetable:** the stored one is the week of 4 January 2027, repeated. Holidays are not in it, so on those days the metro and the S-tog fallback can differ from the real trains. The program slows M3 down on purpose: Rejseplanen's file says 23 minutes for a full loop, the metro operator says about 28. Renew it every few months, as `tools/make_timetable.py` explains.
 - **LED numbers:** `chip/led_map.json` comes with the design files of the board. If the design changes, copy the new file here and to the board.
 
 ## Files
@@ -94,11 +118,12 @@ After changing `settings.py`, copy it again: `python -m mpremote cp settings.py 
 - `chip/ledmap/app.py`: chooses between them
 - `chip/ledmap/trips.py`: where a train is right now
 - `chip/ledmap/lights.py`: colours, tails, pulses and the current limit
-- `tests/`: run with `python -m pytest`
+- `run_on_computer.py` and `simulator/`: the simulator
+- `tests/`: run with `python -m pytest`, after `python -m pip install pytest`
 
 ## Data and license
 
 The code is under the MIT license (see `LICENSE`). The train data is not:
 
 - `chip/timetable.json` is taken from [Rejseplanen's GTFS file](https://www.rejseplanen.info/labs/GTFS.zip), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It holds one week, metro and S-tog only, in a shorter format.
-- `tests/transitous_sample.json` is one answer from Transitous cut down to the S-trains and two other trains, also Rejseplanen's data. Live data comes from [these sources](https://transitous.org/sources/).
+- `tests/transitous_sample.json` and `simulator/recorded_s_trains.json` are single answers from Transitous, cut down to the S-trains (and two other trains in the first), also Rejseplanen's data. Live data comes from [these sources](https://transitous.org/sources/).

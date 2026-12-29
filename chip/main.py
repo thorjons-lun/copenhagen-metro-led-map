@@ -140,10 +140,14 @@ def main():
         time.sleep_ms(max(1, FRAME_MS - time.ticks_diff(time.ticks_ms(), started)))
 
 
-if __name__ == "__main__":
+def start():
     try:
         main()
     except Exception as error:  # Ctrl-C still stops the program
         print("Stopped:", repr(error), "- restarting in 60 seconds")
         time.sleep(60)
         machine.reset()
+
+
+if __name__ == "__main__":
+    start()

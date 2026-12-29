@@ -58,7 +58,7 @@ def trips(network, stream, lines):
                 (clock.parse(s["departure"]), clock.parse(s["arrival"]),
                  clean(s["from"]["name"]), clean(s["to"]["name"])))
     found = []
-    for (line, _), parts in runs.items():
+    for (line, _), parts in sorted(runs.items()):  # the same order every time, or shared tails would change colour
         parts.sort()
         stops = [(parts[0][2], parts[0][0], parts[0][0])]
         for n, (_, arrive, _, end) in enumerate(parts):
